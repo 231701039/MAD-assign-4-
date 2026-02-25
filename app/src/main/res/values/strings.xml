@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">prototype</string>
+    <string name="right_swipe">Right Swipe</string>
+    <string name="left_swipe">Left Swipe</string>
+</resources>
