@@ -11,7 +11,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import kotlin.math.abs
- 
+
 class MainActivity : AppCompatActivity() {
     private lateinit var gestureDetector: GestureDetector
 
